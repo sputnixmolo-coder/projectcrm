@@ -1,32 +1,19 @@
 {
-  "name": "crm-russian",
+  "name": "novacrm",
   "version": "1.0.0",
-  "private": true,
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "typecheck": "tsc --noEmit" },
-  "dependencies": {
-    "@dnd-kit/core": "^6.1.0",
-    "@hookform/resolvers": "^3.9.0",
-    "@supabase/ssr": "^0.5.2",
-    "@supabase/supabase-js": "^2.45.4",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.451.0",
-    "next": "14.2.15",
-    "next-themes": "^0.3.0",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "react-hook-form": "^7.53.0",
-    "recharts": "^2.12.7",
-    "tailwind-merge": "^2.5.2",
-    "xlsx": "^0.18.5",
-    "zod": "^3.23.8"
+  "description": "CRM-система: клиенты, сделки, Kanban-доска, задачи, аналитика",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
-  "devDependencies": {
-    "@types/node": "^20.16.0",
-    "@types/react": "^18.3.0",
-    "@types/react-dom": "^18.3.0",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.47",
-    "tailwindcss": "^3.4.13",
-    "typescript": "^5.6.0"
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
   }
 }
